@@ -1,6 +1,6 @@
 ---
 name: sigmaos-linux-elementaryos-maintenance
-description: Maintain SigmaOS-linux-elementaryos (system): SigmaOS component SigmaOS-linux-elementaryos
+description: "Maintain SigmaOS-linux-elementaryos (system): SigmaOS component SigmaOS-linux-elementaryos"
 ---
 
 # SigmaOS-linux-elementaryos Maintenance & Parity Skill
