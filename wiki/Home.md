@@ -1,6 +1,6 @@
 # SigmaOS-linux-elementaryos
 
-SigmaOS component SigmaOS-linux-elementaryos
+Linux distribution persona for SigmaOS.
 
 ## Overview
 
