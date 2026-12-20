@@ -1,6 +1,6 @@
 [component]
 name = "SigmaOS-linux-elementaryos"
-description = "SigmaOS component SigmaOS-linux-elementaryos"
+description = "Linux distribution persona for SigmaOS"
 version = "0.1.0"
 tier = 4
 
